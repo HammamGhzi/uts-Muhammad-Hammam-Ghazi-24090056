@@ -2,7 +2,7 @@ document.addEventListener('DOMContentLoaded', function () {
     // =======================================
     // A. LOGIKA LOGIN (index.html)
     // =======================================
-    const CORRECT_USERNAME = "Hammam";
+    const CORRECT_USERNAME = "hammamghazi54@gmail.com";
     const CORRECT_PASSWORD = "24090056";
 
     const loginForm = document.getElementById('loginForm');
@@ -28,10 +28,10 @@ document.addEventListener('DOMContentLoaded', function () {
                 alert('Login berhasil! Anda akan diarahkan ke Dashboard.');
                 window.location.href = 'dashboard.html';
             } else if (email !== CORRECT_USERNAME) {
-                // Kredensial SALAH: Username salah
-                errorMessage.textContent = 'Username invalid. Harap gunakan "Adisalam".';
+             
+                errorMessage.textContent = 'Username invalid. Harap gunakan "hammamghazi54@gmail.com".';
             } else {
-                // Kredensial SALAH: Password salah
+               
                 errorMessage.textContent = 'Password invalid. Harap periksa NIM Anda.';
             }
         });
