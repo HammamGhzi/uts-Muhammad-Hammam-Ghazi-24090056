@@ -379,6 +379,7 @@ body {
     color: white;
 }
 
+
 /* Responsif untuk Dashboard/Products */
 @media (max-width: 600px) {
     .sidebar {

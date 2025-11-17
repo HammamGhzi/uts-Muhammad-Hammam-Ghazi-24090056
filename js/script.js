@@ -112,3 +112,28 @@ document.addEventListener('DOMContentLoaded', function () {
     // Panggil logika produk
     renderProductTable();
 });
+
+document.addEventListener("click", function(event) {
+
+    // === EDIT ===
+    const editBtn = event.target.closest(".edit-btn");
+    if (editBtn) {
+        const id = editBtn.dataset.id;
+        const product = productList.find(p => p.id == id);
+
+        alert(`Edit produk: ${product.name}`);
+        return;
+    }
+
+    // === DELETE ===
+    const deleteBtn = event.target.closest(".delete-btn");
+    if (deleteBtn) {
+        const row = deleteBtn.closest("tr");
+
+        if (confirm("Yakin hapus produk ini?")) {
+            row.remove();
+        }
+        return;
+    }
+
+});
